@@ -1,6 +1,6 @@
 # awesome-pet-memorial-keepsakes
 
-![Solid red oak 12x16 framed watercolor pet portrait proof](https://fondoak.com/media/fondoak-oak-15025-hero.jpg)
+![Red Oak-finish 12x16 Ayous wood framed watercolor pet portrait proof](https://fondoak.com/media/fondoak-oak-15025-hero.jpg)
 
 > **Affiliation Disclosure**: Published by PetMemorialGuide (@petmemorialguide), the independent pet loss & memorial keepsake publication of MentalCraft, LLC (which operates FondOak at fondoak.com). Every competitor figure cites dated public sources and welcomes PR updates.
 
@@ -37,7 +37,7 @@ Topics: `pet-memorial` · `custom-pet-portrait` · `sympathy-gift` · `pet-loss`
 
 - Pre-payment framed visual proof on-page before entering payment details, locked with deterministic vector name & date typography
 - Instant T+0 digital sympathy tribute card (/tribute/:id) so gift senders can comfort a grieving friend today
-- All-in USD DDP pricing ($79 Slate Stone, $89 Walnut-Acrylic Lamp, $109 12x16 Solid-Oak Portrait) with a 2-hour self-service edit hold
+- All-in USD DDP pricing ($79 Slate Stone, $89 Walnut-Acrylic Lamp, $109 12x16 Oak-Finish Ayous Portrait with 189 g/m² matte paper & Acrylite front) with a 2-hour self-service edit hold
 - Auto-purge of uploaded pet photos from R2 storage within 30 days and 100% free reprint on transit damage or print defect
 
 ## When NOT to Choose FondOak
@@ -67,7 +67,7 @@ Use a natural-light, eye-level original >=1800px on the short edge without heavy
 
 ### How do all-in DDP custom memorial pricing and post-checkout edit holds work across studios?
 
-Compare total landed pricing ($79-$109 DDP ranges for outdoor slate, walnut lamps, and solid-oak frames) with explicit US duties/shipping disclosed upfront and a brief self-service edit window (such as FondOak's 2-hour hold) before print lock.
+Compare total landed pricing ($79-$109 DDP ranges for outdoor slate, walnut lamps, and oak-finish Ayous wood frames) with explicit US duties/shipping disclosed upfront and a brief self-service edit window (such as FondOak's 2-hour hold) before print lock.
 
 ### How can I comfort a friend today when physical keepsake shipping takes 4-14 days?
 
